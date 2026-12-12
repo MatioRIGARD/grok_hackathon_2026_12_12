@@ -1,0 +1,38 @@
+# KiCad
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.bak
+*.lck
+~*.lck
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*-cache.lib
+# Exports de fab temporaires
+kicad/**/gerbers-tmp/
+*.zip.tmp
+# CAO / rendus
+*.FCStd1
+*.blend1
+*.blend2
+cad/**/tmp/
+design/**/tmp/
+renders-tmp/
+*.exr.tmp
+# Firmware
+build/
+.west/
+*.o
+*.elf.tmp
+# Node / outils
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
