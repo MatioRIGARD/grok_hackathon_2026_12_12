@@ -42,3 +42,7 @@ venv/
 kicad/_work/
 spark-src/
 demo/work/
+# Local hardware-film visual checks (regenerated during review)
+demo/product-check.jpg
+demo/product-end-check.jpg
+demo/video/public/check-*.png
