@@ -1,5 +1,10 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["cairosvg>=2.8,<3"]
+# ///
 """Stage original footage, routed KiCad layers and selected BOM facts."""
 import csv
+import cairosvg
 import hashlib
 import json
 import shutil
@@ -14,6 +19,7 @@ manifest = []
 for board in ['head', 'base', 'micring', 'ledring', 'hall']:
     for source in sorted((ROOT / f'kicad/exports/pcb_{board}/routed').glob('*.svg')):
         shutil.copyfile(source, OUT / source.name)
+        cairosvg.svg2png(url=str(source), write_to=str(OUT / source.with_suffix('.png').name), output_width=1000)
         manifest.append({'source': str(source.relative_to(ROOT)), 'file': source.name,
                          'sha256': hashlib.sha256(source.read_bytes()).hexdigest()})
 source = ROOT / 'demo/out-final/grokball-face.mp4'

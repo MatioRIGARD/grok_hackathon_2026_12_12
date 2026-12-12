@@ -6,7 +6,7 @@
     "studio": "remotion studio",
     "render": "remotion render",
     "typecheck": "tsc --noEmit",
-    "prepare:hardware": "python3 tools/prepare_hardware.py",
+    "prepare:hardware": "uv run tools/prepare_hardware.py",
     "preview:build": "node tools/build-preview.mjs",
     "preview": "uv run tools/serve-preview.py"
   },

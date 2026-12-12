@@ -1,7 +1,7 @@
 import React from 'react';
 import {interpolate,staticFile,useCurrentFrame} from 'remotion';
 import {C,Shell,clamp} from './HardwareStyle';
-export const Mask:React.FC<{board:string;layer:string;color:string;style?:React.CSSProperties}> = ({board,layer,color,style}) => <div style={{position:'absolute',inset:0,backgroundColor:color,maskImage:`url(${staticFile(`assets/hardware/${board}_routed_${layer}.svg`)})`,maskSize:'contain',maskRepeat:'no-repeat',maskPosition:'center',...style}}/>;
+export const Mask:React.FC<{board:string;layer:string;color:string;style?:React.CSSProperties}> = ({board,layer,color,style}) => <div style={{position:'absolute',inset:0,backgroundColor:color,maskImage:`url(${staticFile(`assets/hardware/${board}_routed_${layer}.png`)})`,maskSize:'contain',maskRepeat:'no-repeat',maskPosition:'center',...style}}/>;
 const boards=[['head','HEAD','Compute · vision · display',C.cyan],['base','BASE','Charge · motor driver · power',C.orange],['micring','MIC ARRAY','Four PDM microphones',C.pink],['ledring','LIGHT RING','Eight RGB status LEDs',C.lime],['hall','HOME SENSOR','Magnetic pivot reference',C.cyan]];
 export const Boards=()=>{const f=useCurrentFrame();return <Shell chapter="02 / ELECTRONICS" title="Five boards." subtitle="Compute / power / microphones / light / motion">
  {boards.map(([id,title,sub,color],i)=><div key={id} style={{position:'absolute',left:90+i*354,top:320,width:325,opacity:interpolate(f,[i*3,i*3+10],[0,1],clamp),translate:`0 ${interpolate(f,[i*3,i*3+15],[45,0],clamp)}px`}}>
