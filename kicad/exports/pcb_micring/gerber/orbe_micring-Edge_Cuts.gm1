@@ -1,0 +1,28 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.2+dfsg-1*%
+%TF.CreationDate,2026-12-12T14:10:03+07:00*%
+%TF.ProjectId,orbe_micring,6f726265-5f6d-4696-9372-696e672e6b69,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.2+dfsg-1) date 2026-12-12 14:10:03*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.100000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X16500000Y0D02*
+G75*
+G02*
+X-16500000Y0I-16500000J0D01*
+G01*
+X-16500000Y0D02*
+G75*
+G02*
+X16500000Y0I16500000J0D01*
+G01*
+M02*

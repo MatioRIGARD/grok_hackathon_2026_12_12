@@ -1,0 +1,242 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "c2f0b946-8b15-4137-96e1-bdb887f1928d")
+	(paper "A3")
+	(title_block
+		(title "orbe - carte BASE (O62 HYP, 2 couches)")
+		(date "2026-12-12")
+		(rev "A")
+		(company "orbe (Grokball)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9c47e253-035b-4356-a6cf-c238d9f6bd16")
+		(property "Sheetname" "pivot"
+			(at 20 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pivot.kicad_sch"
+			(at 20 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_base"
+				(path "/c2f0b946-8b15-4137-96e1-bdb887f1928d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Pivot base : 2 x JST-SH 6 (contacts 1-6 et 7-12)"
+		(exclude_from_sim no)
+		(at 22 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a2ed65bc-18eb-4af3-ba6c-051725696c40")
+	)
+	(sheet
+		(at 95 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a3501e80-4a17-4ca1-9478-6224120d8e41")
+		(property "Sheetname" "power"
+			(at 95 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 95 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_base"
+				(path "/c2f0b946-8b15-4137-96e1-bdb887f1928d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "USB-C, chargeur BQ24074, batterie 1C, tampon VSYS, 3V3_B"
+		(exclude_from_sim no)
+		(at 97 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bdbf1c85-1088-4c6c-bfd5-cf4e08d6df95")
+	)
+	(sheet
+		(at 170 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0f58ed47-a874-4e3e-bde5-4783ce565c66")
+		(property "Sheetname" "motor"
+			(at 170 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor.kicad_sch"
+			(at 170 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_base"
+				(path "/c2f0b946-8b15-4137-96e1-bdb887f1928d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Moteur : boost TPS61088 8 V, TMC2209 UART, connecteurs moteur 4P et Hall 3P"
+		(exclude_from_sim no)
+		(at 172 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "96c4f644-4f8f-4ed3-a5e4-20e3b88fbd02")
+	)
+	(sheet
+		(at 245 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "98596f37-3016-4687-af8f-37c09669658f")
+		(property "Sheetname" "ui_audio"
+			(at 245 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ui_audio.kicad_sch"
+			(at 245 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_base"
+				(path "/c2f0b946-8b15-4137-96e1-bdb887f1928d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Alim/donnees anneau LED (limiteur 250 mA, tampon) + sortie HP"
+		(exclude_from_sim no)
+		(at 247 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "36f08c7e-1234-4ee6-b69e-c854ddc186b2")
+	)
+	(text "orbe - carte BASE (O62 HYP, 2 couches)\nProjet genere par kicad/gen/build.py (source unique). Voir kicad/README.md. HYP = hypothese a confirmer."
+		(exclude_from_sim no)
+		(at 20 80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a9a4ebc0-f8ff-4a99-a47d-b464f71cc459")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

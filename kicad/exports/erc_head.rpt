@@ -1,0 +1,23 @@
+ERC report (2026-12-12T13:07:04+0700, Encoding UTF8)
+
+***** Sheet /
+
+***** Sheet /pivot/
+
+***** Sheet /power/
+
+***** Sheet /mcu/
+
+***** Sheet /camera/
+
+***** Sheet /display/
+
+***** Sheet /audio/
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(198.12 mm, 64.77 mm): Symbol U9 Pin 17 [PAD, Unspecified, Line]
+    @(198.12 mm, 64.77 mm): Symbol #PWR0133 Pin 1 [Power input, Line]
+
+***** Sheet /io/
+
+ ** ERC messages: 1  Errors 0  Warnings 1

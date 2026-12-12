@@ -1,0 +1,4 @@
+"Ref","Valeur","Empreinte","MPN","HYP","DNP","Qte"
+"C1","100n","Capacitor_SMD:C_0402_1005Metric","CL05B104KO5NNNC (C1525)","","","1"
+"J1","HALL_3P","Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal","SM03B-SRSS-TB(LF)(SN) (C160403)","meme brochage que J HALL_3P base (cable droit)","","1"
+"U1","DRV5032FADBZR","Package_TO_SOT_SMD:SOT-23","DRV5032FADBZR (C140921)","","","1"

@@ -1,0 +1,5 @@
+video/node_modules/
+work/venv/
+video/out/
+work/*.log
+video/npm.log

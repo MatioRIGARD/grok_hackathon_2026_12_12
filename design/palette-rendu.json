@@ -1,0 +1,226 @@
+{
+  "projet": "orbe",
+  "v2": "v2 G1b figée 12/12/2026, rév. composants (NoseDisplay, 15BY, confidentialité ambre #FFB000) : boule Ø115, AMOLED 1,75\" (noir écran émission 0), pas-à-pas à la place du servo, échelle de scène en mm",
+  "version": "v2 (G1b figée)",
+  "date": "2026-12-12",
+  "convention": "baseColor et emission en hex sRGB ; *Linear = sRGB linéarisé (0-1), à utiliser si le moteur attend des valeurs linéaires. roughness/metallic = PBR metallic-roughness (Blender Principled BSDF, three.js MeshStandardMaterial / MeshPhysicalMaterial pour transmission).",
+  "materiaux": [
+    {
+      "name": "ivoire_tete",
+      "label": "Tête ivoire, mat",
+      "baseColor": "#ECE8DE",
+      "roughness": 0.55,
+      "metallic": 0.0,
+      "baseColorLinear": [
+        0.8388,
+        0.807,
+        0.7305
+      ]
+    },
+    {
+      "name": "graphite_base",
+      "label": "Base graphite, mat",
+      "baseColor": "#2E3135",
+      "roughness": 0.65,
+      "metallic": 0.0,
+      "baseColorLinear": [
+        0.0273,
+        0.0307,
+        0.0356
+      ]
+    },
+    {
+      "name": "noir_accent",
+      "label": "Noir accent, satiné (bouton)",
+      "baseColor": "#0B0C0E",
+      "roughness": 0.3,
+      "metallic": 0.0,
+      "baseColorLinear": [
+        0.0033,
+        0.0037,
+        0.0044
+      ]
+    },
+    {
+      "name": "filet_fume_translucide",
+      "label": "Filet noir fumé translucide",
+      "baseColor": "#1A1B1E",
+      "roughness": 0.35,
+      "metallic": 0.0,
+      "transmission": 0.55,
+      "ior": 1.49,
+      "note": "éteint : filet noir ; allumé : voir etats_filet",
+      "baseColorLinear": [
+        0.0103,
+        0.011,
+        0.013
+      ]
+    },
+    {
+      "name": "face_verre_fume",
+      "label": "Face verre noir fumé, brillant",
+      "baseColor": "#141518",
+      "roughness": 0.05,
+      "metallic": 0.0,
+      "transmission": 0.25,
+      "ior": 1.49,
+      "note": "transmission faible : l'écran éteint disparaît dans le noir ; HYP 0,25 à ajuster au rendu",
+      "baseColorLinear": [
+        0.007,
+        0.0075,
+        0.0091
+      ]
+    },
+    {
+      "name": "ecran_fond",
+      "label": "Écran AMOLED, fond noir",
+      "baseColor": "#000000",
+      "roughness": 0.1,
+      "metallic": 0.0,
+      "emission": "#000000",
+      "emissionStrength": 0.0,
+      "note": "v2 : AMOLED, le noir est un pixel éteint (émission 0, pas de rétroéclairage) ; yeux et graphismes émissifs #FFE6C4",
+      "baseColorLinear": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "pcb_masque_noir",
+      "label": "PCB, masque noir mat",
+      "baseColor": "#141414",
+      "roughness": 0.6,
+      "metallic": 0.0,
+      "baseColorLinear": [
+        0.007,
+        0.007,
+        0.007
+      ]
+    },
+    {
+      "name": "pcb_enig",
+      "label": "PCB, cuivre / ENIG",
+      "baseColor": "#C9A55B",
+      "roughness": 0.3,
+      "metallic": 1.0,
+      "baseColorLinear": [
+        0.5841,
+        0.3763,
+        0.1046
+      ]
+    },
+    {
+      "name": "acier_pas_a_pas",
+      "label": "Pas-à-pas 15BY, acier (si visible)",
+      "baseColor": "#B8BCC2",
+      "roughness": 0.4,
+      "metallic": 1.0,
+      "baseColorLinear": [
+        0.4793,
+        0.5029,
+        0.5395
+      ]
+    }
+  ],
+  "etats_filet": [
+    {
+      "etat": "veille",
+      "emission": "#FFE6C4",
+      "emissionStrength": 0.1,
+      "comportement": "éteint, ou respiration très lente à 10 %",
+      "emissionLinear": [
+        1.0,
+        0.7913,
+        0.552
+      ]
+    },
+    {
+      "etat": "ecoute",
+      "emission": "#E8F4FF",
+      "emissionStrength": 1.0,
+      "comportement": "pulsation, synchronisée avec l'onde de l'écran",
+      "emissionLinear": [
+        0.807,
+        0.9047,
+        1.0
+      ]
+    },
+    {
+      "etat": "reflexion",
+      "emission": "#E8F4FF",
+      "emissionStrength": 0.8,
+      "comportement": "rotation douce d'un segment lumineux autour de l'anneau",
+      "emissionLinear": [
+        0.807,
+        0.9047,
+        1.0
+      ]
+    },
+    {
+      "etat": "erreur_batterie_faible",
+      "emission": "#FF5A1F",
+      "emissionStrength": 0.9,
+      "comportement": "rouge orangé fixe ou clignotement lent",
+      "emissionLinear": [
+        1.0,
+        0.1022,
+        0.0137
+      ]
+    }
+  ],
+  "voyant_confidentialite": {
+    "etat": "confidentialite_camera",
+    "emission": "#FFB000",
+    "emissionStrength": 0.8,
+    "comportement": "point Ø1,5 dead-front ambre 590 nm, câblé en matériel sur l'alimentation caméra",
+    "emissionLinear": [
+      1.0,
+      0.4342,
+      0.0
+    ]
+  },
+  "ecran": {
+    "element": "yeux_ecran",
+    "emission": "#FFE6C4",
+    "emissionStrength": 1.2,
+    "fond": "#000000",
+    "fondEmission": 0.0,
+    "panneau": "AMOLED NoseDisplay ND018AMC466466-B02, CO5300 (HYP), 466×466, zone active Ø43,76",
+    "luminanceMaxCdM2": 700,
+    "luminanceVisibleCdM2_verre25pct": 175,
+    "note": "luminance max d'après la fiche NoseDisplay ND018AMC466466 (variante C') ; 175 = 700 × transmission du verre 0,25 (calcul), HYP",
+    "accents": "accents d'état identiques à l'anneau",
+    "emissionLinear": [
+      1.0,
+      0.7913,
+      0.552
+    ]
+  },
+  "scene_mm": {
+    "unite": "mm",
+    "origine": "plan de pose, axe du pivot = z",
+    "objet": "sphère Ø115 centrée z 46, hauteur 103,5, pied Ø69",
+    "camera_plan_large_mm": 420,
+    "camera_gros_plan_mm": 220,
+    "camera_ecran_mm": 120,
+    "focale_mm_plein_format": 50,
+    "champ_horizontal_plan_large_mm": 300,
+    "lumiere_cle_mm": {
+      "distance": 400,
+      "azimut_deg": 45,
+      "elevation_deg": 35,
+      "taille_softbox": 300
+    },
+    "lumiere_contour_mm": {
+      "distance": 500,
+      "derriere": true
+    },
+    "note": "HYP. Concept A (Ø150) : réutiliser un cadrage A en multipliant les distances par 0,767. Le champ du plan large vaut ≈ 2,6 × Ø115."
+  },
+  "eclairage_video": [
+    "Fond gris neutre clair (#D9D9D6) ou dégradé sombre (#1C1D20) selon le plan ; pas de fond coloré.",
+    "HDRI studio neutre (gris/blanc), rotation choisie pour un reflet doux sur la face en verre.",
+    "Lumière de contour (rim) froide et faible derrière l'objet pour détacher la tête ivoire et le filet du fond."
+  ]
+}

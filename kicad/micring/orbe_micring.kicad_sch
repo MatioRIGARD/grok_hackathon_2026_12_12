@@ -1,0 +1,83 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d5c72a8d-2177-455e-a2e5-e095b4c62901")
+	(paper "A3")
+	(title_block
+		(title "orbe - carte micros + bouton parler/muet O33 x 1,0")
+		(date "2026-12-12")
+		(rev "A")
+		(company "orbe (Grokball)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e8065384-ee04-4557-9b04-b0094734c341")
+		(property "Sheetname" "mics"
+			(at 20 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mics.kicad_sch"
+			(at 20 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_micring"
+				(path "/d5c72a8d-2177-455e-a2e5-e095b4c62901"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "4 x MSM261DDB019, 2 paires L/R, CLK commun"
+		(exclude_from_sim no)
+		(at 22 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "cefc4feb-3044-4dbe-8ca8-bc86e27a2058")
+	)
+	(text "orbe - carte micros + bouton parler/muet O33 x 1,0\nProjet genere par kicad/gen/build.py (source unique). Voir kicad/README.md. HYP = hypothese a confirmer."
+		(exclude_from_sim no)
+		(at 20 80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "22c4100f-0b7c-482a-915a-aef307f822f7")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

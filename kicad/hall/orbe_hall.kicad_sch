@@ -1,0 +1,83 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "6b284a41-0ca2-4668-9062-557dfd11622d")
+	(paper "A3")
+	(title_block
+		(title "orbe - carte Hall 8 x 6 (DRV5032FA)")
+		(date "2026-12-12")
+		(rev "A")
+		(company "orbe (Grokball)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ed2fb342-dda8-487a-9f39-bb79d19a1179")
+		(property "Sheetname" "hall"
+			(at 20 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hall.kicad_sch"
+			(at 20 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_hall"
+				(path "/6b284a41-0ca2-4668-9062-557dfd11622d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Capteur Hall repere 0 deg"
+		(exclude_from_sim no)
+		(at 22 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "15176138-3085-46e4-bc1c-e2c295e5d73e")
+	)
+	(text "orbe - carte Hall 8 x 6 (DRV5032FA)\nProjet genere par kicad/gen/build.py (source unique). Voir kicad/README.md. HYP = hypothese a confirmer."
+		(exclude_from_sim no)
+		(at 20 80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c426eb69-657c-43c1-8051-af2bb8bea49c")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

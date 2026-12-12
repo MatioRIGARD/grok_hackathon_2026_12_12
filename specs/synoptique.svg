@@ -1,0 +1,443 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="2500" viewBox="0 0 2000 1250" font-family="Inter, 'Noto Sans', 'DejaVu Sans', sans-serif">
+<defs>
+  <marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+  <marker id="aD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+  <marker id="aA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker>
+  <marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DB2777"/></marker>
+  <marker id="aM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker>
+  <marker id="aH" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker>
+  <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+  <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+</defs>
+<style>
+  .t{font-size:15px;font-weight:700;fill:#0F172A}
+  .s{font-size:11.5px;fill:#475569}
+  .lp{font-size:12px;font-weight:600;fill:#DC2626}
+  .ld{font-size:12px;font-weight:600;fill:#2563EB}
+  .la{font-size:12px;font-weight:600;fill:#7C3AED}
+  .ll{font-size:12px;font-weight:600;fill:#DB2777}
+  .lm{font-size:12px;font-weight:600;fill:#15803D}
+  .lh{font-size:12px;font-weight:600;fill:#0F766E}
+  .lg{font-size:12px;font-weight:600;fill:#475569}
+  .note{font-size:11.5px;fill:#334155}
+  .box{fill:#FFFFFF;stroke:#CBD5E1;stroke-width:1.4;filter:url(#sh)}
+  .pwr{fill:none;stroke:#DC2626;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+  .dat{fill:none;stroke:#2563EB;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round}
+  .aud{fill:none;stroke:#7C3AED;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round}
+  .led{fill:none;stroke:#DB2777;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round}
+  .mot{fill:none;stroke:#16A34A;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round}
+  .hal{fill:none;stroke:#0F766E;stroke-width:2.1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:7 4}
+  .ctl{fill:none;stroke:#475569;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .chip{font-size:10.5px;font-weight:700;fill:#FFFFFF;letter-spacing:.5px}
+</style>
+
+<rect width="2000" height="1250" fill="#F8FAFC"/>
+<text x="1000" y="52" text-anchor="middle" font-size="34" font-weight="800" fill="#0F172A">Grokball — synoptique électrique (Orbe)</text>
+<text x="1000" y="80" text-anchor="middle" font-size="14.5" fill="#64748B">Assistant vocal et présence relié à Grok Bot · tête pivotante ±90° sur base fixe · boule Ø115 (V2) · carte principale ronde Ø40 (ESP32-S3) dans la tête · contrat rév. B · G2</text>
+
+<!-- ZONES -->
+<rect x="20" y="100" width="740" height="985" rx="18" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+<rect x="38" y="112" width="250" height="30" rx="15" fill="#9A3412"/>
+<text x="163" y="132" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">BASE FIXE · graphite</text>
+
+<rect x="775" y="100" width="190" height="985" rx="18" fill="#F1F5F9" stroke="#64748B" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="870" y="131" text-anchor="middle" font-size="14.5" font-weight="700" fill="#334155" letter-spacing="1">LIAISON PIVOT</text>
+<text x="870" y="149" text-anchor="middle" font-size="11" fill="#475569">pivot ±90° · liaison souple</text>
+<text x="870" y="163" text-anchor="middle" font-size="10.5" fill="#475569">proto : 2 × JST-SH 6 fils</text>
+<text x="870" y="176" text-anchor="middle" font-size="10.5" fill="#475569">cible : FPC 14 cts spirale</text>
+
+<rect x="980" y="100" width="1000" height="985" rx="18" fill="#FBF8F1" stroke="#C9BFA8" stroke-width="2"/>
+<rect x="998" y="112" width="440" height="30" rx="15" fill="#1D4ED8"/>
+<text x="1218" y="132" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF" letter-spacing="1">TÊTE PIVOTANTE · ivoire · carte principale ronde Ø40</text>
+
+<!-- ===================== BASE ===================== -->
+<!-- USB-C -->
+<rect class="box" x="80" y="200" width="180" height="95" rx="10"/>
+<rect x="80" y="200" width="6" height="95" rx="3" fill="#DC2626"/>
+<rect x="170" y="193" width="84" height="17" rx="8" fill="#475569"/><text class="chip" x="212" y="205.5" text-anchor="middle">ARRIÈRE · az 180°</text>
+<text class="t" x="170" y="228" text-anchor="middle">Connecteur USB-C</text>
+<text class="s" x="170" y="247" text-anchor="middle">VBUS 5 V · GND</text>
+<text class="s" x="170" y="264" text-anchor="middle">CC1/CC2 : 5,1 kΩ · USBLC6</text>
+<text class="s" x="170" y="281" text-anchor="middle">D+ / D− (USB 2.0)</text>
+
+<!-- Charger -->
+<rect class="box" x="420" y="185" width="210" height="95" rx="10"/>
+<rect x="420" y="185" width="6" height="95" rx="3" fill="#DC2626"/>
+<text class="t" x="525" y="212" text-anchor="middle">Chargeur Li-ion</text>
+<text class="s" x="525" y="231" text-anchor="middle">BQ24074 · power-path · TS 10 kΩ</text>
+<text class="s" x="525" y="248" text-anchor="middle">ICHG 0,5 A · ILIM 1 A</text>
+<text class="s" x="525" y="265" text-anchor="middle">sortie VSYS 3,0–4,4 V</text>
+<path class="pwr" d="M260,225 L420,225" marker-end="url(#aP)"/>
+<text class="lp" x="340" y="217" text-anchor="middle">VBUS 5 V</text>
+
+<!-- Battery -->
+<rect class="box" x="420" y="335" width="210" height="85" rx="10"/>
+<rect x="420" y="335" width="6" height="85" rx="3" fill="#DC2626"/>
+<text class="t" x="525" y="360" text-anchor="middle">Batterie Li-ion 1S</text>
+<text class="s" x="525" y="379" text-anchor="middle">≈ 1000 mAh · 3,0–4,2 V</text>
+<text class="s" x="525" y="396" text-anchor="middle">protection : PCM du pack</text>
+<path class="pwr" d="M525,280 L525,335" marker-start="url(#aP)" marker-end="url(#aP)"/>
+<text class="lp" x="535" y="312">VBAT 3,0–4,2 V</text>
+
+<!-- VSYS base rail on the left -->
+<path class="pwr" d="M630,205 L660,205 L660,160 L60,160 L60,1010"/>
+<circle cx="660" cy="205" r="3.5" fill="#DC2626"/>
+<text class="lp" x="300" y="153" text-anchor="middle">VSYS 3,0–4,4 V (rail base)</text>
+
+<!-- pivot power -->
+<path class="pwr" d="M660,205 L1200,205" marker-end="url(#aP)"/>
+<text class="lp" x="870" y="197" text-anchor="middle">VSYS ×2 (3,0–4,4 V) → tête</text>
+<path class="pwr" d="M690,240 L1200,240" marker-end="url(#aP)"/>
+<circle cx="690" cy="240" r="3.5" fill="#DC2626"/>
+<text class="lp" x="682" y="244" text-anchor="end">GND</text>
+<text class="lp" x="870" y="232" text-anchor="middle">GND (×4 au total, retours/gardes)</text>
+
+<!-- USB -->
+<path class="dat" d="M170,295 L170,450 L1200,450"/>
+<text class="ld" x="560" y="442" text-anchor="middle">USB_DP / USB_DN → ESP32 GPIO19/20</text>
+
+<!-- speaker -->
+<rect class="box" x="520" y="490" width="210" height="90" rx="10"/>
+<rect x="520" y="490" width="6" height="90" rx="3" fill="#7C3AED"/>
+<rect x="523" y="483" width="100" height="17" rx="8" fill="#475569"/><text class="chip" x="573" y="495.5" text-anchor="middle">AVANT · az 0°</text>
+<path d="M690,525 L700,525 L712,515 L712,560 L700,550 L690,550 z" fill="#7C3AED"/>
+<text class="t" x="615" y="522" text-anchor="middle">Haut-parleur</text>
+<text class="s" x="615" y="541" text-anchor="middle">unique · Ø28 · 8 Ω</text>
+<text class="s" x="615" y="558" text-anchor="middle">base, avant</text>
+<text class="s" x="615" y="573" text-anchor="middle">ampli dans la tête</text>
+<path class="aud" d="M1200,535 L730,535" marker-end="url(#aA)"/>
+<text class="la" x="870" y="527" text-anchor="middle">SPK+ / SPK− (depuis l'ampli de la tête)</text>
+
+<!-- LDO 3V3_B -->
+<rect class="box" x="90" y="490" width="180" height="75" rx="10"/>
+<rect x="90" y="490" width="6" height="75" rx="3" fill="#DC2626"/>
+<text class="t" x="180" y="516" text-anchor="middle">LDO 3V3_B</text>
+<text class="s" x="180" y="535" text-anchor="middle">ME6211C33 · base</text>
+<text class="s" x="180" y="552" text-anchor="middle">VIO TMC2209 · Hall</text>
+<path class="pwr" d="M60,527 L90,527" marker-end="url(#aP)"/>
+<text class="lp" x="54" y="508" text-anchor="end">VSYS</text>
+
+<!-- LED buffer -->
+<rect class="box" x="520" y="620" width="210" height="70" rx="10"/>
+<rect x="520" y="620" width="6" height="70" rx="3" fill="#DB2777"/>
+<text class="t" x="625" y="648" text-anchor="middle">Buffer / level shifter</text>
+<text class="s" x="625" y="667" text-anchor="middle">RING_DATA → niveau VSYS</text>
+<text class="s" x="625" y="682" text-anchor="middle">(74AHCT1G125)</text>
+<path class="led" d="M1200,655 L730,655" marker-end="url(#aL)"/>
+<text class="ll" x="870" y="647" text-anchor="middle">RING_DATA (1 fil, depuis l'ESP32)</text>
+<path class="pwr" d="M60,578 L490,578 L490,655 L520,655" marker-end="url(#aP)"/>
+<circle cx="60" cy="578" r="3.5" fill="#DC2626"/>
+<text class="lp" x="360" y="571" text-anchor="middle">VSYS</text>
+
+<!-- LED ring -->
+<rect class="box" x="520" y="725" width="210" height="90" rx="10"/>
+<rect x="520" y="725" width="6" height="90" rx="3" fill="#DB2777"/>
+<rect x="523" y="718" width="150" height="17" rx="8" fill="#475569"/><text class="chip" x="598" y="730.5" text-anchor="middle">FILET · z 48–49,6 · FIXE</text>
+<text class="t" x="615" y="760" text-anchor="middle">Anneau lumineux d'état</text>
+<text class="s" x="615" y="779" text-anchor="middle">8 LED WS2812B (XL-1615)</text>
+<text class="s" x="615" y="796" text-anchor="middle">1 tous les 45° · VDD = VSYS</text>
+<g><circle cx="700" cy="760" r="5" fill="#FFE6C4" stroke="#DB2777"/><circle cx="710" cy="772" r="5" fill="#E8F4FF" stroke="#DB2777"/><circle cx="700" cy="784" r="5" fill="#FFB347" stroke="#DB2777"/></g>
+<path class="led" d="M625,690 L625,725" marker-end="url(#aL)"/>
+<text class="ll" x="633" y="712">DIN</text>
+<path class="pwr" d="M690,690 L690,725" marker-end="url(#aP)"/>
+<text class="lp" x="698" y="712">VSYS</text>
+
+<!-- Boost -->
+<rect class="box" x="80" y="600" width="180" height="85" rx="10"/>
+<rect x="80" y="600" width="6" height="85" rx="3" fill="#EA580C"/>
+<text class="t" x="170" y="626" text-anchor="middle">Boost TPS61088</text>
+<text class="s" x="170" y="645" text-anchor="middle">VMOT 8 V · EN = VMOT_EN</text>
+<text class="s" x="170" y="662" text-anchor="middle">pull-down 100 kΩ</text>
+<text class="s" x="170" y="678" text-anchor="middle">(coupé moteur à l'arrêt)</text>
+<path class="pwr" d="M60,625 L80,625" marker-end="url(#aP)"/>
+
+<!-- TMC2209 -->
+<rect class="box" x="300" y="845" width="200" height="95" rx="10"/>
+<rect x="300" y="845" width="6" height="95" rx="3" fill="#16A34A"/>
+<text class="t" x="400" y="870" text-anchor="middle">Driver TMC2209-LA</text>
+<text class="s" x="400" y="889" text-anchor="middle">StealthChop · UART seul (VACTUAL)</text>
+<text class="s" x="400" y="906" text-anchor="middle">Rsense 2 × 0,75 Ω · adresse 0</text>
+<text class="s" x="400" y="923" text-anchor="middle">VIO = 3V3_B · sans STEP/DIR</text>
+<path class="pwr" d="M170,685 L170,705 L340,705 L340,845" marker-end="url(#aP)"/>
+<text class="lp" x="255" y="698" text-anchor="middle">VMOT 8 V</text>
+<path class="mot" d="M1200,890 L500,890" marker-start="url(#aM)" marker-end="url(#aM)"/>
+<text class="lm" x="870" y="882" text-anchor="middle">UART_TMC — UART 1 fil ↔ ESP32 IO44</text>
+
+<path class="pwr" d="M282,905 L300,905" marker-end="url(#aP)"/>
+<!-- Motor -->
+<rect class="box" x="300" y="975" width="200" height="90" rx="10"/>
+<rect x="300" y="975" width="6" height="90" rx="3" fill="#16A34A"/>
+<circle cx="474" cy="1020" r="14" fill="#F1F5F9" stroke="#16A34A" stroke-width="1.5"/>
+<circle cx="474" cy="1020" r="4" fill="#16A34A"/>
+<text class="t" x="390" y="1000" text-anchor="middle">Moteur pas-à-pas</text>
+<text class="s" x="390" y="1019" text-anchor="middle">15BY à réducteur 1/150</text>
+<text class="s" x="390" y="1036" text-anchor="middle">30 Ω · 150 mA/phase · A/B</text>
+<text class="s" x="390" y="1053" text-anchor="middle">axe vertical du pivot</text>
+<path class="mot" d="M370,940 L370,975" marker-end="url(#aM)"/>
+<path class="mot" d="M430,940 L430,975" marker-end="url(#aM)"/>
+<text class="lm" x="362" y="962" text-anchor="end">Phase A</text>
+<text class="lm" x="438" y="962">Phase B</text>
+
+<!-- Hall -->
+<rect class="box" x="80" y="860" width="180" height="90" rx="10"/>
+<rect x="80" y="860" width="6" height="90" rx="3" fill="#0F766E"/>
+<text class="t" x="170" y="885" text-anchor="middle">Hall DRV5032FA</text>
+<text class="s" x="170" y="904" text-anchor="middle">numérique · position</text>
+<text class="s" x="170" y="921" text-anchor="middle">de départ (zéro)</text>
+<text class="s" x="170" y="938" text-anchor="middle">alimenté en 3V3_B</text>
+<path class="pwr" d="M270,540 L282,540 L282,571 A7,7 0 0 0 282,585 L282,698 A7,7 0 0 0 282,712 L282,905" />
+<text class="lp" x="276" y="745" text-anchor="end">3V3_B</text>
+<path class="pwr" d="M282,790 L272,790 L272,860" marker-end="url(#aP)"/>
+<rect x="215" y="958" width="36" height="30" rx="4" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="233" y="978" text-anchor="middle" font-size="10" font-weight="700" fill="#0F766E">N | S</text>
+<text class="s" x="233" y="1002" text-anchor="middle" font-size="10">aimant</text>
+<path d="M215,905 L233,905 L233,958" stroke="#0F766E" stroke-width="1.3" stroke-dasharray="3 3" fill="none"/>
+<path class="hal" d="M170,950 L170,1072 L740,1072 L740,940 L1180,940"/>
+<text class="lh" x="870" y="932" text-anchor="middle">HALL (3V3_B) → expandeur I²C</text>
+
+<!-- notes base -->
+<rect x="520" y="985" width="220" height="80" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-dasharray="4 3"/>
+<text class="note" x="530" y="1005">Butées mécaniques ±100°</text>
+<text class="note" x="530" y="1021">(fente 200°) · logiciel ±90°.</text>
+<text class="note" x="530" y="1037">Calage sur le Hall (zéro)</text>
+<text class="note" x="530" y="1053">à la mise sous tension.</text>
+
+<!-- pivot count -->
+<rect x="782" y="958" width="176" height="122" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2"/>
+<text x="870" y="975" text-anchor="middle" font-size="12.5" font-weight="800" fill="#334155">14 contacts (§4.2)</text>
+<text x="870" y="990" text-anchor="middle" font-size="10.5" fill="#475569">10 actifs + 4 GND</text>
+<g font-size="9.5" fill="#334155">
+<text x="790" y="1005">1 GND</text><text x="790" y="1017">2 VSYS</text><text x="790" y="1029">3 VSYS</text><text x="790" y="1041">4 GND</text><text x="790" y="1053">5 SPK+</text><text x="790" y="1065">6 SPK−</text><text x="790" y="1077">7 USB_DP</text>
+<text x="872" y="1005">8 USB_DN</text><text x="872" y="1017">9 UART_TMC</text><text x="872" y="1029">10 HALL</text><text x="872" y="1041">11 VMOT_EN</text><text x="872" y="1053">12 RING_DATA</text><text x="872" y="1065">13 GND</text><text x="872" y="1077">14 GND</text>
+</g>
+<!-- ===================== HEAD ===================== -->
+<!-- regulator -->
+<rect class="box" x="1200" y="185" width="190" height="90" rx="10"/>
+<rect x="1200" y="185" width="6" height="90" rx="3" fill="#DC2626"/>
+<text class="t" x="1295" y="212" text-anchor="middle">Régulateur 3V3</text>
+<text class="s" x="1295" y="231" text-anchor="middle">buck-boost TPS63802 · 2 A</text>
+<text class="s" x="1295" y="248" text-anchor="middle">entrée VSYS 3,0–4,4 V</text>
+<text class="s" x="1295" y="265" text-anchor="middle">sortie 3V3</text>
+
+<!-- 3V3 rail top -->
+<path class="pwr" d="M1390,205 L1962,205 L1962,740" />
+<text class="lp" x="1410" y="197">3V3</text>
+<path class="pwr" d="M1470,205 L1470,225" marker-end="url(#aP)"/>
+<path class="pwr" d="M1295,275 L1295,320" marker-end="url(#aP)"/>
+<text class="lp" x="1303" y="303">3V3</text>
+<path class="pwr" d="M1972,850 L1710,850" marker-end="url(#aP)"/>
+<circle cx="1972" cy="850" r="3.5" fill="#DC2626"/>
+<circle cx="1962" cy="850" r="3.5" fill="#DC2626"/>
+<text class="lp" x="1835" y="842" text-anchor="middle">VSYS_AMP</text>
+<!-- display logic 3V3 + BL VSYS -->
+<path class="pwr" d="M1200,172 L1972,172 L1972,850"/>
+<path class="pwr" d="M1200,205 L1200,172"/>
+<text class="lp" x="1700" y="165" text-anchor="middle">VSYS (ampli)</text>
+<!-- mic filter feed -->
+<path class="pwr" d="M1962,740 L1900,740" marker-end="url(#aP)"/>
+<text class="lp" x="1928" y="732" text-anchor="middle">3V3</text>
+
+<!-- load switch -->
+<rect class="box" x="1430" y="225" width="150" height="80" rx="10"/>
+<rect x="1430" y="225" width="6" height="80" rx="3" fill="#DC2626"/>
+<text class="t" x="1505" y="250" text-anchor="middle">Switch de charge</text>
+<text class="s" x="1505" y="269" text-anchor="middle">caméra (load switch)</text>
+<text class="s" x="1505" y="286" text-anchor="middle">EN = CAM_EN (expandeur)</text>
+<path class="pwr" d="M1580,265 L1615,265 L1615,365 L1630,365" marker-end="url(#aP)"/>
+<text class="lp" x="1606" y="352" text-anchor="end">3V3_CAM</text>
+
+<!-- camera -->
+<rect class="box" x="1630" y="320" width="220" height="100" rx="10"/>
+<rect x="1630" y="320" width="6" height="100" rx="3" fill="#2563EB"/>
+<rect x="1748" y="313" width="100" height="17" rx="8" fill="#475569"/><text class="chip" x="1798" y="325.5" text-anchor="middle">FACE · 12 h</text>
+<text class="t" x="1740" y="352" text-anchor="middle">Caméra OV2640</text>
+<text class="s" x="1740" y="371" text-anchor="middle">DVP 8 bits + SCCB (I2C)</text>
+<text class="s" x="1740" y="388" text-anchor="middle">FPC 24 broches</text>
+<text class="s" x="1740" y="405" text-anchor="middle">alim. 3V3_CAM + 3V3 (DOVDD)</text>
+
+<!-- camera LDO -->
+<rect class="box" x="1630" y="225" width="130" height="65" rx="10"/>
+<rect x="1630" y="225" width="6" height="65" rx="3" fill="#DC2626"/>
+<text class="t" x="1695" y="250" text-anchor="middle">LDO caméra</text>
+<text class="s" x="1695" y="269" text-anchor="middle">2V8 · 1V3</text>
+<path class="pwr" d="M1615,257 L1630,257" marker-end="url(#aP)"/>
+<path class="pwr" d="M1695,290 L1695,320" marker-end="url(#aP)"/>
+<text class="lp" x="1706" y="300">2V8 / 1V3</text>
+
+<!-- privacy LED -->
+<rect class="box" x="1800" y="225" width="150" height="90" rx="10"/>
+<rect x="1800" y="225" width="6" height="90" rx="3" fill="#F59E0B"/>
+<circle cx="1930" cy="243" r="7" fill="#FFE6C4" stroke="#D97706" stroke-width="1.5"/>
+<text class="t" x="1875" y="250" text-anchor="middle">Voyant de</text>
+<text class="t" x="1875" y="267" text-anchor="middle">confidentialité</text>
+<text class="s" x="1875" y="285" text-anchor="middle">LED blanc chaud</text>
+<text class="s" x="1875" y="302" text-anchor="middle">câblé en matériel</text>
+<path class="pwr" d="M1695,305 L1775,305 L1775,270 L1800,270" marker-end="url(#aP)"/>
+<circle cx="1695" cy="305" r="3.5" fill="#DC2626"/>
+
+<!-- display -->
+<rect class="box" x="1630" y="480" width="230" height="110" rx="10"/>
+<rect x="1630" y="480" width="6" height="110" rx="3" fill="#2563EB"/>
+<rect x="1633" y="473" width="150" height="17" rx="8" fill="#475569"/><text class="chip" x="1708" y="485.5" text-anchor="middle">FACE · SOUS LA CAMÉRA</text>
+<circle cx="1830" cy="512" r="14" fill="#0F172A"/>
+<circle cx="1825" cy="509" r="2.5" fill="#FFE6C4"/><circle cx="1835" cy="509" r="2.5" fill="#FFE6C4"/>
+<text class="t" x="1735" y="515" text-anchor="middle">AMOLED Viewe 1,75&quot;</text>
+<text class="s" x="1735" y="534" text-anchor="middle">466×466 · CO5300 · QSPI</text>
+<text class="s" x="1735" y="551" text-anchor="middle">FPC 24 · visage animé + infos</text>
+<text class="s" x="1735" y="568" text-anchor="middle">VCI + IOVCC = 3V3_DISP</text>
+<text class="s" x="1735" y="584" text-anchor="middle" font-size="10">ELVDD/ELVSS générés par le module</text>
+
+<!-- display load switch 3V3_DISP -->
+<rect class="box" x="1630" y="615" width="230" height="64" rx="10"/>
+<rect x="1630" y="615" width="6" height="64" rx="3" fill="#DC2626"/>
+<text class="t" x="1745" y="640" text-anchor="middle">Switch écran 3V3_DISP</text>
+<text class="s" x="1745" y="659" text-anchor="middle">interrupteur de charge</text>
+<text class="s" x="1745" y="674" text-anchor="middle">EN = DISP_EN (expandeur P4)</text>
+<path class="pwr" d="M1962,647 L1860,647" marker-end="url(#aP)"/>
+<circle cx="1962" cy="647" r="3.5" fill="#DC2626"/>
+<text class="lp" x="1910" y="639" text-anchor="middle">3V3</text>
+<path class="pwr" d="M1700,615 L1700,590" marker-end="url(#aP)"/>
+<text class="lp" x="1692" y="607" text-anchor="end">3V3_DISP</text>
+
+<!-- mic filter -->
+<rect class="box" x="1760" y="710" width="140" height="70" rx="10"/>
+<rect x="1760" y="710" width="6" height="70" rx="3" fill="#DC2626"/>
+<text class="t" x="1830" y="737" text-anchor="middle">Filtre micros</text>
+<text class="s" x="1830" y="756" text-anchor="middle">ferrite + LDO</text>
+<text class="s" x="1830" y="771" text-anchor="middle">EN = MIC_EN (expandeur)</text>
+
+<!-- mic crown -->
+<rect class="box" x="1480" y="710" width="250" height="90" rx="10"/>
+<rect x="1480" y="710" width="6" height="90" rx="3" fill="#7C3AED"/>
+<rect x="1483" y="703" width="170" height="17" rx="8" fill="#475569"/><text class="chip" x="1568" y="715.5" text-anchor="middle">COURONNE Ø40 · PÔLE</text>
+<text class="t" x="1605" y="742" text-anchor="middle">4 micros MEMS PDM</text>
+<text class="s" x="1605" y="761" text-anchor="middle">az 45°, 135°, 225°, 315°</text>
+<text class="s" x="1605" y="778" text-anchor="middle">4 × MSM261DDB019 · 2 paires L/R</text>
+<text class="s" x="1605" y="793" text-anchor="middle">nappe 6 fils</text>
+<path class="pwr" d="M1760,755 L1730,755" marker-end="url(#aP)"/>
+<text class="lp" x="1745" y="790" text-anchor="middle" font-size="10">3V3_MIC</text>
+
+<!-- amp -->
+<rect class="box" x="1480" y="830" width="230" height="80" rx="10"/>
+<rect x="1480" y="830" width="6" height="80" rx="3" fill="#7C3AED"/>
+<text class="t" x="1595" y="856" text-anchor="middle">Ampli MAX98357A</text>
+<text class="s" x="1595" y="875" text-anchor="middle">I2S1 : BCLK, LRCLK, DOUT · classe D</text>
+<text class="s" x="1595" y="892" text-anchor="middle">alim. VSYS_AMP (VSYS filtré)</text>
+
+<!-- button -->
+<rect class="box" x="1480" y="935" width="250" height="70" rx="10"/>
+<rect x="1480" y="935" width="6" height="70" rx="3" fill="#475569"/>
+<rect x="1483" y="928" width="110" height="17" rx="8" fill="#0B0C0E"/><text class="chip" x="1538" y="940.5" text-anchor="middle">PÔLE · z 135</text>
+<text class="t" x="1605" y="964" text-anchor="middle">Bouton pôle parler / muet</text>
+<text class="s" x="1605" y="982" text-anchor="middle">appui : parler · appui long : couper</text>
+<text class="s" x="1605" y="997" text-anchor="middle">caméra + micros</text>
+
+<!-- reset -->
+<rect class="box" x="1480" y="1025" width="250" height="48" rx="10"/>
+<rect x="1480" y="1025" width="6" height="48" rx="3" fill="#475569"/>
+<text class="t" x="1605" y="1045" text-anchor="middle">Bouton BOOT de service</text>
+<text class="s" x="1605" y="1062" text-anchor="middle">en parallèle du bouton pôle · GPIO0</text>
+
+<!-- ESP32 -->
+<rect class="box" x="1200" y="320" width="200" height="560" rx="12" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="1210" y="332" width="180" height="26" rx="6" fill="#1E293B"/>
+<text x="1300" y="350" text-anchor="middle" font-size="11" font-weight="600" fill="#E2E8F0">antenne PCB · bord de carte</text>
+<text class="t" x="1300" y="385" text-anchor="middle">ESP32-S3-WROOM-1</text>
+<text class="t" x="1300" y="403" text-anchor="middle">N16R8</text>
+<text class="s" x="1300" y="423" text-anchor="middle">Wi-Fi 2,4 GHz + BLE</text>
+<text class="s" x="1300" y="440" text-anchor="middle">16 Mo flash · 8 Mo PSRAM</text>
+<line x1="1218" y1="456" x2="1382" y2="456" stroke="#E2E8F0"/>
+<text class="s" x="1300" y="482" text-anchor="middle">USB natif GPIO19/20</text>
+<text class="s" x="1300" y="504" text-anchor="middle">DVP + SCCB → caméra</text>
+<text class="s" x="1300" y="526" text-anchor="middle">QSPI → AMOLED 1,75&quot;</text>
+<text class="s" x="1300" y="548" text-anchor="middle">I2S0 PDM RX ← 4 micros</text>
+<text class="s" x="1300" y="570" text-anchor="middle">I2S1 → ampli HP</text>
+<text class="s" x="1300" y="592" text-anchor="middle">IO45 RING_DATA → anneau (pivot)</text>
+<text class="s" x="1300" y="614" text-anchor="middle">IO44 UART_TMC ↔ TMC (pivot)</text>
+<text class="s" x="1300" y="636" text-anchor="middle">I²C → expandeur (CAM_EN, MIC_EN,</text>
+<text class="s" x="1300" y="658" text-anchor="middle">VMOT_EN, HALL, DISP_EN)</text>
+<text class="s" x="1300" y="680" text-anchor="middle">GPIO0 ← bouton pôle ‖ BOOT</text>
+
+<!-- antenna keepout -->
+<rect x="995" y="290" width="190" height="50" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-dasharray="4 3"/>
+<text x="1090" y="310" text-anchor="middle" font-size="11" font-weight="600" fill="#92400E">Antenne en bord de carte,</text>
+<text x="1090" y="326" text-anchor="middle" font-size="11" font-weight="600" fill="#92400E">haut/arrière · keepout, loin de</text>
+<path d="M1185,315 L1192,315 L1192,345 L1200,345" stroke="#D97706" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+
+<!-- head left-side pivot entries go into ESP32 left edge -->
+
+<!-- right side links -->
+<!-- CAM_EN -->
+<path class="ctl" d="M1400,345 L1415,345 L1415,265 L1430,265" marker-end="url(#aG)"/>
+<text class="lg" x="1406" y="232">CAM_EN</text>
+<!-- DVP -->
+<path class="dat" d="M1400,395 L1630,395" marker-start="url(#aD)" marker-end="url(#aD)"/>
+<text class="ld" x="1515" y="387" text-anchor="middle">DVP 8 bits + SCCB</text>
+<text class="s" x="1515" y="412" text-anchor="middle" font-size="10.5">XCLK, PCLK, VSYNC, HREF</text>
+<!-- display bus -->
+<path class="dat" d="M1400,535 L1630,535" marker-end="url(#aD)"/>
+<text class="ld" x="1515" y="527" text-anchor="middle">QSPI : SCK IO21 · CS IO47</text>
+<text class="ld" x="1515" y="552" text-anchor="middle" font-size="10.5">D0 IO48 · D1 IO14 · D2 IO43 · D3 IO3</text>
+<!-- RST TE -->
+<path class="ctl" d="M1630,575 L1560,575 L1560,650 L1400,650" marker-end="url(#aG)" stroke-dasharray="6 4"/>
+<text class="lg" x="1480" y="642" text-anchor="middle">TE → IO46 (option)</text>
+<text class="lg" x="1552" y="590" text-anchor="end">RST ← EN</text>
+<!-- PDM -->
+<path class="aud" d="M1400,740 L1480,740" marker-end="url(#aA)"/>
+<path class="aud" d="M1400,775 L1480,775" marker-end="url(#aA)"/>
+<text class="la" x="1440" y="712" text-anchor="middle" font-size="10.5">I2S0 PDM RX</text>
+<text class="la" x="1440" y="734" text-anchor="middle" font-size="10">CLK+DATA0</text>
+<text class="la" x="1440" y="792" text-anchor="middle" font-size="10">DATA1</text>
+<!-- I2S amp -->
+<path class="aud" d="M1400,865 L1480,865" marker-end="url(#aA)"/>
+<text class="la" x="1440" y="888" text-anchor="middle" font-size="10">I2S1</text>
+<!-- SPK from amp to pivot -->
+<path class="aud" d="M1710,880 L1742,880 L1742,916 L1408,916 A8,8 0 0 0 1392,916 L1368,916 A8,8 0 0 0 1352,916 L1186,916 A8,8 0 0 0 1170,916 L1150,916 L1150,548 A8,8 0 0 0 1150,532 L1150,535 L1200,535"/>
+<text class="la" x="1830" y="912" text-anchor="middle">SPK+ / SPK− + ferrites</text>
+<!-- button -->
+<path class="ctl" d="M1480,970 L1400,970 L1400,880" marker-end="url(#aG)"/>
+<text class="lg" x="1440" y="962" text-anchor="middle">GPIO0</text>
+<!-- reset -->
+<path class="ctl" d="M1480,1049 L1360,1049 L1360,880" marker-end="url(#aG)"/>
+<text class="lg" x="1420" y="1041" text-anchor="middle">GPIO0</text>
+
+<!-- expander -->
+<rect class="box" x="1195" y="915" width="140" height="150" rx="10" stroke="#475569"/>
+<rect x="1195" y="915" width="6" height="150" rx="3" fill="#475569"/>
+<text class="t" x="1265" y="938" text-anchor="middle" font-size="13">Expandeur I²C</text>
+<text class="s" x="1265" y="954" text-anchor="middle" font-size="10.5">8 bits · PCA9554</text>
+<text class="s" x="1265" y="974" text-anchor="middle" font-size="10.5">P0 CAM_EN → caméra</text>
+<text class="s" x="1265" y="990" text-anchor="middle" font-size="10.5">P1 MIC_EN → micros</text>
+<text class="s" x="1265" y="1006" text-anchor="middle" font-size="10.5">P2 VMOT_EN → pivot</text>
+<text class="s" x="1265" y="1022" text-anchor="middle" font-size="10.5">P3 HALL ← pivot</text>
+<text class="s" x="1265" y="1038" text-anchor="middle" font-size="10.5">P4 DISP_EN → écran</text>
+<text class="s" x="1265" y="1054" text-anchor="middle" font-size="10">P5–P7 libres</text>
+<path class="ctl" d="M1250,880 L1250,915" marker-start="url(#aG)" marker-end="url(#aG)"/>
+<text class="lg" x="1262" y="903" font-size="10.5">I²C</text>
+<!-- VMOT_EN pivot -->
+<path class="mot" d="M1195,990 L1162,990 L1162,826 L350,826 A7,7 0 0 0 336,826 L292,826 A7,7 0 0 0 278,826 L70,826 L70,650 L80,650" marker-end="url(#aM)"/>
+<text class="lm" x="870" y="819" text-anchor="middle">VMOT_EN → EN du TPS61088</text>
+<!-- HALL to expander -->
+<path class="hal" d="M1180,940 L1180,1015 L1195,1015" marker-end="url(#aH)"/>
+
+<!-- ===================== LEGEND ===================== -->
+<rect x="20" y="1100" width="1960" height="135" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="42" y="1128" font-size="15" font-weight="700" fill="#0F172A">Légende</text>
+<line class="pwr" x1="42" y1="1155" x2="102" y2="1155" marker-end="url(#aP)"/>
+<text class="s" x="114" y="1159" font-size="12.5">Alimentation : VBUS 5 V · VBAT 3,0–4,2 V · VSYS 3,0–4,4 V · VMOT 8 V · 3V3 · 3V3_CAM · 3V3_MIC · 3V3_B · 3V3_DISP · VSYS_AMP</text>
+<line class="dat" x1="42" y1="1185" x2="102" y2="1185" marker-end="url(#aD)"/>
+<text class="s" x="114" y="1189" font-size="12.5">Données : USB_DP / USB_DN, QSPI écran AMOLED, DVP 8 bits + SCCB caméra, I²C expandeur</text>
+<line class="aud" x1="42" y1="1215" x2="102" y2="1215" marker-end="url(#aA)"/>
+<text class="s" x="114" y="1219" font-size="12.5">Audio : PDM (I2S0, 4 micros), I2S1 (ampli), SPK+ / SPK− (HP)</text>
+<line class="led" x1="900" y1="1155" x2="960" y2="1155" marker-end="url(#aL)"/>
+<text class="s" x="972" y="1159" font-size="12.5">Anneau lumineux d'état : RING_DATA (1 fil adressable)</text>
+<line class="mot" x1="900" y1="1185" x2="960" y2="1185" marker-end="url(#aM)"/>
+<text class="s" x="972" y="1189" font-size="12.5">Moteur : UART_TMC (UART 1 fil), VMOT_EN, phases A/B</text>
+<line class="hal" x1="900" y1="1215" x2="960" y2="1215" marker-end="url(#aH)"/>
+<text class="s" x="972" y="1219" font-size="12.5">Capteur de position Hall (zéro)</text>
+<line class="ctl" x1="1420" y1="1155" x2="1480" y2="1155" marker-end="url(#aG)"/>
+<text class="s" x="1492" y="1159" font-size="12.5">Commandes : GPIO0 boutons, RST/TE écran, CAM_EN / MIC_EN / DISP_EN</text>
+<rect x="1420" y="1176" width="60" height="17" rx="8" fill="#475569"/>
+<text x="1492" y="1189" font-size="12.5" class="s">Étiquette grise : emplacement physique (design figé)</text>
+<text class="s" x="1420" y="1219" font-size="12.5">Flèche = sens du signal ou de l'énergie · niveau bus</text>
+</svg>

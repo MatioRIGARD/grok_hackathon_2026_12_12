@@ -1,0 +1,73 @@
+{
+  "_doc": "Config des assets (chemins relatifs à public/). Copies des fichiers cad/ et kicad/exports/.",
+  "product": {
+    "exploded": "assets/cad/grokball-exploded-v2.glb",
+    "assembled": "assets/cad/grokball-assembly-v2.glb"
+  },
+  "pcb": {
+    "base": {
+      "label": "Carte base",
+      "layers": [
+        {
+          "name": "Edge.Cuts",
+          "file": "assets/spark/base/base_routed_Edge.Cuts.svg"
+        },
+        {
+          "name": "B.Cu",
+          "file": "assets/spark/base/base_routed_B.Cu.svg"
+        },
+        {
+          "name": "B.Mask",
+          "file": "assets/spark/base/base_routed_B.Mask.svg"
+        },
+        {
+          "name": "F.Cu",
+          "file": "assets/spark/base/base_routed_F.Cu.svg"
+        },
+        {
+          "name": "F.Mask",
+          "file": "assets/spark/base/base_routed_F.Mask.svg"
+        },
+        {
+          "name": "F.Silkscreen",
+          "file": "assets/spark/base/base_routed_F.Silkscreen.svg"
+        }
+      ]
+    },
+    "head": {
+      "label": "Carte tête",
+      "layers": [
+        {
+          "name": "Edge.Cuts",
+          "file": "assets/spark/head_routed/head_routed_Edge.Cuts.svg"
+        },
+        {
+          "name": "B.Cu",
+          "file": "assets/spark/head_routed/head_routed_B.Cu.svg"
+        },
+        {
+          "name": "B.Mask",
+          "file": "assets/spark/head_routed/head_routed_B.Mask.svg"
+        },
+        {
+          "name": "F.Cu",
+          "file": "assets/spark/head_routed/head_routed_F.Cu.svg"
+        },
+        {
+          "name": "F.Mask",
+          "file": "assets/spark/head_routed/head_routed_F.Mask.svg"
+        },
+        {
+          "name": "F.Silkscreen",
+          "file": "assets/spark/head_routed/head_routed_F.Silkscreen.svg"
+        }
+      ]
+    }
+  },
+  "colors": {
+    "ivoire": "#ECE8DE",
+    "graphite": "#2E3135",
+    "noir": "#0B0C0E",
+    "glow": "#5CE1E6"
+  }
+}

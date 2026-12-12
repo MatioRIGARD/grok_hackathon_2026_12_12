@@ -1,0 +1,83 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "4bca7c6e-ee71-47c4-9db8-50977886a9c8")
+	(paper "A3")
+	(title_block
+		(title "orbe - anneau LED O104/92, 8 x WS2812B")
+		(date "2026-12-12")
+		(rev "A")
+		(company "orbe (Grokball)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 20 40)
+		(size 60 20)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00869eb5-b8ad-4f86-b73f-5ba413f37e77")
+		(property "Sheetname" "ring"
+			(at 20 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ring.kicad_sch"
+			(at 20 60.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "orbe_ledring"
+				(path "/4bca7c6e-ee71-47c4-9db8-50977886a9c8"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "8 x WS2812B chainees"
+		(exclude_from_sim no)
+		(at 22 48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c7e06f9f-e2ff-43d0-bf3c-f3a46126baf0")
+	)
+	(text "orbe - anneau LED O104/92, 8 x WS2812B\nProjet genere par kicad/gen/build.py (source unique). Voir kicad/README.md. HYP = hypothese a confirmer."
+		(exclude_from_sim no)
+		(at 20 80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "406e2ccf-b0a5-4b17-8311-51392ae70590")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -1,0 +1,6 @@
+"Ref","Valeur","Empreinte","MPN","HYP","DNP","Qte"
+"C1,C3,C5,C7,C9","100n","Capacitor_SMD:C_0402_1005Metric","CL05B104KO5NNNC (C1525)","anti-rebond/ESD leger, DNP possible","","5"
+"C2,C4,C6,C8","10u","Capacitor_SMD:C_0603_1608Metric","CL10A106KP8NNNC (C19702)","","","4"
+"J1","FFC6","orbe:FFC_6P_P0.5mm_FHH20_HYP","HC-FPC-0.5-6P-FHH20 (C19273937)","","","1"
+"MK1-MK4","MSM261DDB019","Sensor_Audio:Knowles_LGA-5_3.5x2.65mm","MSM261DDB019 (C51928210)","L/R : GND = gauche, VDD = droite","","4"
+"SW1","PARLER_MUET","Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A","TS-1187A-B-A-B (C318884)","tact 5,1x5,1 face F (coque), BTN = GPIO0 tete (pull-up 10k tete)","","1"

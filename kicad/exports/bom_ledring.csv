@@ -1,0 +1,5 @@
+"Ref","Valeur","Empreinte","MPN","HYP","DNP","Qte"
+"C1","10u","Capacitor_SMD:C_0603_1608Metric","CL10A106KP8NNNC (C19702)","","","1"
+"C2-C9","100n","Capacitor_SMD:C_0402_1005Metric","CL05B104KO5NNNC (C1525)","","","8"
+"J1","ANNEAU_LED_3P","Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal","SM03B-SRSS-TB(LF)(SN) (C160403)","meme brochage que J ANNEAU_LED_3P base (cable droit)","","1"
+"LED1-LED8","WS2812B","LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm","WS2812B-B/W (C2761795) HYP","","","8"
