@@ -1,0 +1,192 @@
+[
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_B.Cu.svg",
+    "file": "head_routed_B.Cu.svg",
+    "sha256": "b7bbab3814373d0be54f8f4b5527d6811ad73d306392d788ac713f718487cdb1"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_B.Mask.svg",
+    "file": "head_routed_B.Mask.svg",
+    "sha256": "9323872725071eaffbba847a830966888866d61cf704fe9d18814f8c6f0a7ea1"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_B.Silkscreen.svg",
+    "file": "head_routed_B.Silkscreen.svg",
+    "sha256": "523440b63fd66356dc22256f3958414f680e7b59771e7642cd301e2e17ca0000"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_Edge.Cuts.svg",
+    "file": "head_routed_Edge.Cuts.svg",
+    "sha256": "c574328aea5b0c47fde771b0cdccc32582908e9f76494e94766af047beec5c4c"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_F.Cu.svg",
+    "file": "head_routed_F.Cu.svg",
+    "sha256": "e13026340d82b91ba0596d5c63d7a806fe565e84063c8beac8230d6209825cb8"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_F.Mask.svg",
+    "file": "head_routed_F.Mask.svg",
+    "sha256": "d957fedfe08d7a9f56d3c288577bce1a5b20cc0ed329f3ca3b9d810d47a47bec"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_F.Silkscreen.svg",
+    "file": "head_routed_F.Silkscreen.svg",
+    "sha256": "0be315801a00258a617b7b2e0d788315dfa76b5e684fbb4903c7c841c38e5e5f"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_In1.Cu.svg",
+    "file": "head_routed_In1.Cu.svg",
+    "sha256": "67dc20eafeebf653770a57a81880e6fb1dac64df9c9b357903df187d7acd114b"
+  },
+  {
+    "source": "kicad/exports/pcb_head/routed/head_routed_In2.Cu.svg",
+    "file": "head_routed_In2.Cu.svg",
+    "sha256": "d9f3e2ffb9458b4bee44b385b4d4ccb3c7f780f3d66c8c39bac8fc4e3bd002ad"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_B.Cu.svg",
+    "file": "base_routed_B.Cu.svg",
+    "sha256": "6064dfe7c8aef25eeb024482f8a5e6fa1b6293ff1cebcd6d3aea93014c5dbf6b"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_B.Mask.svg",
+    "file": "base_routed_B.Mask.svg",
+    "sha256": "214b35f63368a234120050e85e6c24c6c05d667110f03eaf72bcea825fbbca08"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_B.Silkscreen.svg",
+    "file": "base_routed_B.Silkscreen.svg",
+    "sha256": "7c6eaa922b7affcf6eaa23505fd90500f068c973a044711b787a31ec44c3d51c"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_Edge.Cuts.svg",
+    "file": "base_routed_Edge.Cuts.svg",
+    "sha256": "45c2507133db42b5daa56b6a8e67f553871611269c26e67539c885e6a0b687af"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_F.Cu.svg",
+    "file": "base_routed_F.Cu.svg",
+    "sha256": "88c6de57db0b10f4fa4c2fef8b74aa74121d32f7b3cb11b46e77ac4aec696b54"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_F.Mask.svg",
+    "file": "base_routed_F.Mask.svg",
+    "sha256": "27c4e6c841e4d5139983c99d641ae134a508c2e94b9ce55cbcb6bb337459655e"
+  },
+  {
+    "source": "kicad/exports/pcb_base/routed/base_routed_F.Silkscreen.svg",
+    "file": "base_routed_F.Silkscreen.svg",
+    "sha256": "32cb07d6bce584698fd26ae4cebaaa5471849d476c1123b3a9001e9fc1b19a26"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_B.Cu.svg",
+    "file": "micring_routed_B.Cu.svg",
+    "sha256": "dc4eb5d42fac8c4f35c72f5634abc2a539e4a23b55b95f1c268a73009e40f265"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_B.Mask.svg",
+    "file": "micring_routed_B.Mask.svg",
+    "sha256": "2c276a091d27ab7b3eab5ae6f64d2490e004c78626099061dbab61f8c089c533"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_B.Silkscreen.svg",
+    "file": "micring_routed_B.Silkscreen.svg",
+    "sha256": "a105b614ac6cb6b78520de3c7e8f3cb14f1223dce7523e43ed8755eca29edc96"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_Edge.Cuts.svg",
+    "file": "micring_routed_Edge.Cuts.svg",
+    "sha256": "a5820ff09bdc09892cddc625451ac76b817f1c2cc1348f8d18d1175ad8877aff"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_F.Cu.svg",
+    "file": "micring_routed_F.Cu.svg",
+    "sha256": "271684c8ddb83673349a2c6ec6f39e3da65d236679eba3491c0c06552a521eb1"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_F.Mask.svg",
+    "file": "micring_routed_F.Mask.svg",
+    "sha256": "5dfab63767f3cb92c05426296011bcd799308fb775eb8fde85163f15408c316e"
+  },
+  {
+    "source": "kicad/exports/pcb_micring/routed/micring_routed_F.Silkscreen.svg",
+    "file": "micring_routed_F.Silkscreen.svg",
+    "sha256": "6c5ae5f02dbcfe3bf275e2879d3045d6440193b90b5e34abaff43c0ed9786e13"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_B.Cu.svg",
+    "file": "ledring_routed_B.Cu.svg",
+    "sha256": "a8e971d981e969361c82fad1e817cd9a4839804efdd2f4018582850fac73e0ff"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_B.Mask.svg",
+    "file": "ledring_routed_B.Mask.svg",
+    "sha256": "a1c5a1de6b69019d61764574ddd5fc2bc6f9ed1b3b9c23cea5fc06ed3988b6ae"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_B.Silkscreen.svg",
+    "file": "ledring_routed_B.Silkscreen.svg",
+    "sha256": "3f04c157f6174d13e3959d03c09d64711ecdd8689d3065e414bf0ea31414c407"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_Edge.Cuts.svg",
+    "file": "ledring_routed_Edge.Cuts.svg",
+    "sha256": "a6c59cddad154e9875ab5ccafb16f61b690f3ec4e3f2672bd9d21d381ff20ea9"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_F.Cu.svg",
+    "file": "ledring_routed_F.Cu.svg",
+    "sha256": "1b5df38406616fa844c32076329106b4b9dc348def229e93757018a9b6c954e1"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_F.Mask.svg",
+    "file": "ledring_routed_F.Mask.svg",
+    "sha256": "bbc05670001c9d8c1ea8aa2b45cc52492f4f9aab59478f71cb9a7a7d2f7e31b8"
+  },
+  {
+    "source": "kicad/exports/pcb_ledring/routed/ledring_routed_F.Silkscreen.svg",
+    "file": "ledring_routed_F.Silkscreen.svg",
+    "sha256": "99a269cc2ce9d5c1ed5b776056f0bbcd35ed77be4f871c39f0202bd463efb1f8"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_B.Cu.svg",
+    "file": "hall_routed_B.Cu.svg",
+    "sha256": "75f86de8581bd0d060aca9cd6b608155cfdcbeb95476b3dcdfb4e6d38d4df4fe"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_B.Mask.svg",
+    "file": "hall_routed_B.Mask.svg",
+    "sha256": "883d705b6bb8ce18a7bc1ff924142ff6b5122f2e437128fad4e66fcb17f89bba"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_B.Silkscreen.svg",
+    "file": "hall_routed_B.Silkscreen.svg",
+    "sha256": "5ae89ed67909138f488c2e475b0cc8b6464f38d523d9fb3a95272ef92177b33d"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_Edge.Cuts.svg",
+    "file": "hall_routed_Edge.Cuts.svg",
+    "sha256": "64776c28106af211e3b772c4e718018ad3c1bd39ea123aba9359ebb1c48cd571"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_F.Cu.svg",
+    "file": "hall_routed_F.Cu.svg",
+    "sha256": "08571d1c6230143793013e8eef3a46649f5f8dc40d8bebcc3e34471b8c3439f3"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_F.Mask.svg",
+    "file": "hall_routed_F.Mask.svg",
+    "sha256": "56f99db9e452697b55729ef735a62d983721457f85c21a8466d72aa68db11a06"
+  },
+  {
+    "source": "kicad/exports/pcb_hall/routed/hall_routed_F.Silkscreen.svg",
+    "file": "hall_routed_F.Silkscreen.svg",
+    "sha256": "23cfe4ebfb4f21001a9e3230107476d79ced11b5857507f6afcb8b876f80fd10"
+  },
+  {
+    "source": "demo/out-final/grokball-face.mp4",
+    "file": "original-product.mp4",
+    "sha256": "68d474aa3f644629817f74abf6480d5b278da04a370a6b51761fb8bf1ef7aa2d"
+  }
+]

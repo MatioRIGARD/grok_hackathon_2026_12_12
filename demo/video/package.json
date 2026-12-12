@@ -4,12 +4,17 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render"
+    "render": "remotion render",
+    "typecheck": "tsc --noEmit",
+    "prepare:hardware": "python3 tools/prepare_hardware.py",
+    "preview:build": "node tools/build-preview.mjs",
+    "preview": "uv run tools/serve-preview.py"
   },
   "dependencies": {
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
     "@remotion/cli": "^4.0.549",
+    "@remotion/player": "4.0.549",
     "@remotion/three": "^4.0.549",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -18,7 +23,9 @@
   },
   "devDependencies": {
     "@types/react": "^18.3.32",
+    "@types/react-dom": "18.3.7",
     "@types/three": "^0.171.0",
+    "esbuild": "0.28.1",
     "typescript": "^7.0.2"
   }
 }

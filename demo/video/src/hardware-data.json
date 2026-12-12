@@ -1,0 +1,49 @@
+{
+  "lineCount": 64,
+  "items": [
+    {
+      "id": "MCU-01",
+      "role": "COMPUTE",
+      "part": "ESP32-S3-WROOM-1U",
+      "qty": "1"
+    },
+    {
+      "id": "CAM-01",
+      "role": "VISION",
+      "part": "OV2640",
+      "qty": "1"
+    },
+    {
+      "id": "AUD-01",
+      "role": "MICROPHONES",
+      "part": "MSM261DDB019",
+      "qty": "4"
+    },
+    {
+      "id": "AUD-02",
+      "role": "AUDIO AMP",
+      "part": "MAX98357A",
+      "qty": "1"
+    },
+    {
+      "id": "PWR-01",
+      "role": "CHARGER",
+      "part": "BQ24074",
+      "qty": "1"
+    },
+    {
+      "id": "PWR-04",
+      "role": "REGULATOR",
+      "part": "TPS63802",
+      "qty": "1"
+    },
+    {
+      "id": "MOT-02",
+      "role": "MOTOR DRIVER",
+      "part": "TMC2209",
+      "qty": "1"
+    }
+  ],
+  "source": "specs/bom_frozen.csv",
+  "status": "FREEZE-CANDIDATE"
+}
